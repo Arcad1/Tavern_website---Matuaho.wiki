@@ -1,6 +1,6 @@
 Insert Wireframe, Moodboard etc
 
-# # My Home-Page design
+# My Home-Page design
 <img width="452" height="360" alt="Mock Up 4" src="https://github.com/user-attachments/assets/aee5b5f5-1cb7-483f-a835-6f5c64bd9267" />
 
 <img width="536" height="442" alt="Screenshot 1" src="https://github.com/user-attachments/assets/9fd48c65-5bff-4da4-b328-7e101bf27e57" />

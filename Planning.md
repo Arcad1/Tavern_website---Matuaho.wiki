@@ -6,7 +6,7 @@ Insert Wireframe, Moodboard etc
 # My Homepage with the colour design
 <img width="552" height="397" alt="Screenshot 2 2" src="https://github.com/user-attachments/assets/2e2b3af5-d703-4ee8-9964-71872a28d0b6" />
 
-##  My About-us Page
+# My About-us Page
 <img width="560" height="535" alt="Screenshot 3 2" src="https://github.com/user-attachments/assets/39cb07d2-dec5-4ac5-88d5-1b080e12aeb8" />
 
 # My time/events page (I did major tweaks to the design so it's not even close to looking like the Mock up.

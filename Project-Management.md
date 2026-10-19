@@ -1,9 +1,9 @@
 Discuss how you managed project
 
-VERSION CONTROL
+# VERSION CONTROL
 
-ITERATIONS
+# ITERATIONS
 
-TIMING etc
+# TIMING etc
 
-KANBAN Board
+# KANBAN Board

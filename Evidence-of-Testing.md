@@ -25,3 +25,4 @@ https://github.com/user-attachments/assets/82c190d1-6818-4c41-ae4d-e31b77cf0760
 
 
 # CSS and HTML Validation
+I used W3 Validator for both my CSS and HTML.
